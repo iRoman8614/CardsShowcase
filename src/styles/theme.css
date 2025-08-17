@@ -1,0 +1,21 @@
+:root[main-theme='light'] {
+    --bg: #ffffff;
+    --text: #000000;
+    --card-bg: #f9f9f9;
+    --card-border: #eeeeee;
+    --text-secondary: #6b7280;
+    --accent-color: #3b82f6;
+    --accent-color-hover: #2563eb;
+    --loader-track: #eeeeee;
+}
+
+:root[main-theme='dark'] {
+    --bg: #1e1e1e;
+    --text: #f0f0f0;
+    --card-bg: #2d2d2d;
+    --card-border: #444444;
+    --text-secondary: #9ca3af;
+    --accent-color: #60a5fa;
+    --accent-color-hover: #3b82f6;
+    --loader-track: #ffffff;
+}
